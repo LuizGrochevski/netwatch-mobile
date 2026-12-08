@@ -1,4 +1,4 @@
-const API = 'http://192.168.15.12:8000'
+const API = 'http://0.0.0.0:8000'
 
 async function request(path, options = {}) {
   let res
